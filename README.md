@@ -1,43 +1,32 @@
+# 51每日大赛 - 每日主题赛事信息与规则公示平台
 
+[![Platform](https://img.shields.io/badge/Platform-51每日大赛-purple?style=flat-square)](https://www.51mrdsw.cloud)
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)](https://www.51mrdsw.cloud)
 
-# 🌟 每日大赛 · Dasai Daily
+> 🔗 **官方访问入口**：[https://www.51mrdsw.cloud](https://www.51mrdsw.cloud)
 
-**每日主题赛事资讯与作品展示平台**
+## 📌 平台简介
 
-[![Website](https://img.shields.io/badge/Website-dasaidaily.cloud-emerald?style=flat-square&logo=google-chrome)](https://www.dasaidaily.cloud)
-[![Status](https://img.shields.io/badge/Status-Online-success?style=flat-square)](https://www.dasaidaily.cloud)
-[![Topic](https://img.shields.io/badge/Topic-Daily%20Contests%20%26%20Showcase-blue?style=flat-square)](#)
-
-[访问官网](https://www.dasaidaily.cloud) · [核心模块](#-核心模块) · [平台优势](#-为什么选择每日大赛) · [提交反馈](../../issues)
-
-
-
-## 🌐 访问与支持
-
-- **官方网站**：[https://www.dasaidaily.cloud](https://www.dasaidaily.cloud)
-
+**51每日大赛（51mrdsw.cloud）** 是一个聚焦每日主题赛事信息发布与活动规则透明公示的线上平台。致力于为广大参与者提供清晰、及时的每日主题指引、赛制说明及赛程动态查询服务，保障活动信息公开、规范可查。
 
 ---
 
-## 📖 项目概述
+## ✨ 核心功能
 
-日常高频创作离不开稳定的命题输入与高质量的同侪作品参考。**每日大赛 (`dasaidaily.cloud`)** 围绕“每日主题赛事资讯聚合”与“精选作品可视化展示”构建，为设计、开发及跨界创作者提供一站式灵感补给站。
+* **🎯 每日主题发布**
+  每日定时更新当期赛事主题方向与核心看点，帮助创作者及参与者快速把握创作重点与活动节奏。
+* **📋 规则透明公示**
+  完整呈现投稿标准、评审机制、时间节点及注意事项，规则条理清晰，确保各类条款有据可依。
+* **📢 赛况与公告同步**
+  实时跟进每期赛事进程、入围名单及官方通知，第一时间获取最新活动进展与结果公示。
 
-## ✨ 核心模块
+---
 
-| 模块名称 | 功能描述 |
-| :--- | :--- |
-| **🔥 每日主题广场** | 每日同步最新主题挑战赛信息、命题解读与参与指南 |
-| **🎨 作品展示画廊** | 汇集精选参赛作品，支持按主题与风格快速浏览学习 |
-| **⏰ 赛程节点看板** | 结构化呈现征稿周期、截止时间及阶段动态，避免错过节点 |
-| **⚡ 极速浏览体验** | 面向多端设备优化的轻量页面结构，加载迅速、排版清爽 |
+## 🛡️ 访问与收藏
 
-## 💡 为什么选择每日大赛？
+1. 请认准官方指定入口：**`https://www.51mrdsw.cloud`**，参赛或投稿前请先查阅当期公示规则。
+2. 欢迎点击仓库右上角 **Star ⭐** 或将官网加入浏览器书签（`Ctrl + D` / `Cmd + D`），随时掌握每日最新主题与赛况更新。
 
-1. **资讯高时效**：每日定时更新最新主题赛事动态，保持信息新鲜度。
-2. **灵感有抓手**：以“命题 + 作品”双视角呈现内容，兼顾参赛实用性与审美参考。
-3. **体验零负担**：无需繁琐跳转，打开网页即可直达核心赛讯与精选展示区。
+---
 
-## 📸 页面预览
-
-> 💡 *提示：可将网站首页截图保存至 `assets/preview.png` 并取消下方注释以展示效果*
+*© 2026 51每日大赛 (51mrdsw.cloud). All Rights Reserved.*
