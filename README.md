@@ -10,7 +10,12 @@
 
 [访问官网](https://www.dasaidaily.cloud) · [核心模块](#-核心模块) · [平台优势](#-为什么选择每日大赛) · [提交反馈](../../issues)
 
-</div>
+> `<!-- ![每日大赛首页预览](./assets/preview.png) -->`
+
+## 🌐 访问与支持
+
+- **官方网站**：[https://www.dasaidaily.cloud](https://www.dasaidaily.cloud)
+
 
 ---
 
@@ -36,9 +41,3 @@
 ## 📸 页面预览
 
 > 💡 *提示：可将网站首页截图保存至 `assets/preview.png` 并取消下方注释以展示效果*
-> `<!-- ![每日大赛首页预览](./assets/preview.png) -->`
-
-## 🌐 访问与支持
-
-- **官方网站**：[https://www.dasaidaily.cloud](https://www.dasaidaily.cloud)
-- **问题与建议**：如
