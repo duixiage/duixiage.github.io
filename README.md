@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # 🌟 每日大赛 · Dasai Daily
 
@@ -10,7 +10,7 @@
 
 [访问官网](https://www.dasaidaily.cloud) · [核心模块](#-核心模块) · [平台优势](#-为什么选择每日大赛) · [提交反馈](../../issues)
 
-> `<!-- ![每日大赛首页预览](./assets/preview.png) -->`
+
 
 ## 🌐 访问与支持
 
